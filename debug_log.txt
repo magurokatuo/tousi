@@ -1,0 +1,5 @@
+--- New Run ---
+2025-09-14 13:46:35.176144+00:00: Downloading 60-minute (hourly) data for XBT/JPY since 2025-08-15 13:46:35 UTC...
+2025-09-14 13:46:35.176439+00:00: KrakenAPI initialized.
+2025-09-14 13:46:35.176492+00:00: Starting download loop with since=1755265595
+2025-09-14 13:46:35.176531+00:00: Calling API with since=1755265595
